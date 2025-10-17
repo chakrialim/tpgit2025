@@ -1,0 +1,42 @@
+
+#box1{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(15, 145, 171) ;
+    position : relative ;
+    top: 100px ;
+    left: 100px ;
+}
+
+#box2{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(228, 89, 43) ;
+    position : absolute ;
+    
+}
+
+.btn{
+    font-size: 25px;
+    border-radius: 25px ;
+    position : relative ;
+    color:white;
+    top: 200px ;
+    left: 400px ;
+}
+
+.buttonPlus{
+    background-color: green; 
+    left: 375px ;
+}
+.buttonMinus{
+    background-color: red;
+    left: 425px ;
+}
+
+.counter{
+    font-size: 25px;
+    position : relative ;
+    top: 200px ;
+    left: 425px ;
+}

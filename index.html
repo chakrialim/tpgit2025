@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Button counter</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+
+<body>
+
+
+    <button class="btn buttonPlus" onclick="updateCounter()">+</button>
+    <button class="btn buttonMinus" onclick="decreaseCounter()">-</button>
+    <p class="counter" id="numClick">0</p>
+    <script>
+        let numclick = 0;
+        function updateCounter(){
+            numclick++;
+            document.getElementById("numClick").innerHTML = numclick;
+
+        }
+        function decreaseCounter(){
+            if(numclick > 0){
+                numclick--;
+            }
+            document.getElementById("numClick").innerHTML = numclick;
+
+        }
+    </script>
+</body>
+</html>
